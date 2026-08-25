@@ -1,4 +1,4 @@
-# Week of Aug 23: Kochan Chapter 2 + Ghidra Deep Dive
+# Week of Aug 25: Kochan Chapter 2 + Ghidra Deep Dive
 
 ## Kochan C — Chapter 2 (complete)
 Typed, predicted, and ran all six sample programs (2.1–2.6), covering:
