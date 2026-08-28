@@ -1,9 +1,15 @@
 #include <stdio.h>
-
 int main (void)
 {
-	int result = 87 - 15;
-	printf ("The result of 87 minus 15 is %i\n", result);
+    int F;
+    double C;
 
-	return 0;
+    F = 27;
+
+    C = (F - 32)  / 1.8;
+
+    printf("Fahrenheit: %d\n", F);
+    printf("Celsius: %.2f\n", C);
+
+    return 0;
 }
