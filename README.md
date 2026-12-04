@@ -22,19 +22,21 @@ Building toward a career as a defensive malware analyst and reverse engineer.
 | PHL 260 | Ethical Problem-Solving                   | Responsible disclosure, legal boundaries, ethics          |
 | CYB 240 | Application Security                      | OWASP Top 10, secure design principles, cookie security   |
 | CYB 300 | System and Communication Security         | Bash/PowerShell scripting, PKI/CA, system hardening       |
+| CYB 410 | Security Risk Management                  | Risk registers, BIA, data life cycle, bias in decisions   |
+| CYB 260 | Legal and Human Factors of Cyber          | Privacy law, HIPAA, forensics/evidence, social engineering |
 
 ## Current coursework
 
-| Course            | Title                                            |
-| ----------------- | ------------------------------------------------ |
-| actively studying | C programming, Python refresh, Ghidra, TryHackMe |
+| Course            | Title                                            | Term / Dates               |
+| ----------------- | ------------------------------------------------ | -------------------------- |
+| CYB 400           | Security Assessment and Auditing                 | 2026 C-6, Oct – Dec 2026   |
+| CYB 320           | Incident Response and Investigation              | 2026 C-6, Oct – Dec 2026   |
+| actively studying | C programming, Python refresh, Ghidra, TryHackMe | ongoing                    |
 
 ## Upcoming coursework
 
 | Course  | Title                            | Term / Dates                  | Relevance                                             |
 | ------- | ---------------------------------- | -------------------------------- | -------------------------------------------------------- |
-| CYB 410 | Security Risk Management           | 2026 C-5, Aug 31 – Oct 25, 2026   | Threat, impact, relevance, and likelihood in balanced security controls |
-| CYB 260 | Legal and Human Factors of Cyber   | 2026 C-5, Aug 31 – Oct 25, 2026   | Social engineering defense, privacy law, and ethics       |
 
 ---
 
