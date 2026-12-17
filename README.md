@@ -24,13 +24,15 @@ Building toward a career as a defensive malware analyst and reverse engineer.
 | CYB 300 | System and Communication Security         | Bash/PowerShell scripting, PKI/CA, system hardening       |
 | CYB 410 | Security Risk Management                  | Risk registers, BIA, data life cycle, bias in decisions   |
 | CYB 260 | Legal and Human Factors of Cyber          | Privacy law, HIPAA, forensics/evidence, social engineering |
+| CYB 400 | Security Assessment and Auditing          | OpenVAS/Nmap assessments, CIS Controls 5/6, board briefing |
+| CYB 320 | Incident Response and Investigation       | IRP/BCP/DRP, ransomware response, chain of custody, forensics |
 
 ## Current coursework
 
 | Course            | Title                                            | Term / Dates               |
 | ----------------- | ------------------------------------------------ | -------------------------- |
-| CYB 400           | Security Assessment and Auditing                 | 2026 C-6, Oct – Dec 2026   |
-| CYB 320           | Incident Response and Investigation              | 2026 C-6, Oct – Dec 2026   |
+| CYB 420           | Enterprise Security                              | 2027 C-1, Jan – Feb 2027   |
+| IDS 410           | Problem Solving for Social Change (capstone)     | 2027 C-1, Jan – Feb 2027   |
 | actively studying | C programming, Python refresh, Ghidra, TryHackMe | ongoing                    |
 
 ## Upcoming coursework
@@ -53,10 +55,13 @@ Building toward a career as a defensive malware analyst and reverse engineer.
 
 ## Certifications
 
-| Cert                                    | Status  |
-| ----------------------------------------- | ------- |
-| BTL1 — Blue Team Labs One                 | Planned |
-| GREM — GIAC Reverse Engineering Malware   | Planned |
+| Cert                                              | Status              |
+| ------------------------------------------------- | ------------------- |
+| CompTIA Security+                                 | Next — 2027         |
+| TryHackMe SAL1 — Security Analyst Level 1         | Planned             |
+| CCD — CyberDefenders Certified Defender           | Planned             |
+| TCM PMRP — Practical Malware Research Professional | Planned             |
+| GREM — GIAC Reverse Engineering Malware           | Long-term goal      |
 
 ---
 
